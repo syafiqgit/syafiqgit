@@ -2,9 +2,11 @@
 
 # Hi, I'm Syafiq 👋
 
-**Fullstack engineer shipping AI features with the Claude API**
+<a href="https://portofolio-website-syafiq.vercel.app">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1200&color=2F81F7&center=true&vCenter=true&width=560&lines=Fullstack+engineer+shipping+AI+features;Next.js+%C2%B7+TypeScript+%C2%B7+Supabase;Building+diundangdigital.id;Open+to+freelance+projects" alt="Fullstack engineer shipping AI features with the Claude API" />
+</a>
 
-Next.js · TypeScript · Supabase — Tangerang, Indonesia (UTC+7)
+Tangerang, Indonesia (UTC+7)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://portofolio-website-syafiq.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/syafiq-fe)
@@ -46,13 +48,50 @@ I turn ideas into working products with Next.js, TypeScript and Supabase, and bu
   <img src="https://skillicons.dev/icons?i=nextjs,react,ts,remix,tailwind,supabase,postgres,vercel,sentry,git&perline=10" alt="Next.js, React, TypeScript, Remix, Tailwind CSS, Supabase, PostgreSQL, Vercel, Sentry, Git" />
 </p>
 
-**AI:** Claude API · Claude Code · MCP  
-**Testing & tooling:** Playwright · Zod · Zustand
+<details>
+<summary><b>See the full breakdown</b></summary>
+<br>
+
+| Area | Tools |
+| --- | --- |
+| Frontend | React 19, TypeScript, Next.js 16, Remix, Tailwind CSS |
+| Backend & data | Supabase (Postgres with RLS), Zod |
+| AI | Claude API, Claude Code, MCP |
+| Testing & deploy | Playwright, Vercel, Sentry |
+| State | Zustand |
+
+</details>
+
+## GitHub activity
+
+<div align="center">
+  <a href="https://github.com/syafiqgit?tab=repositories">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syafiqgit/syafiqgit/output/stats-dark.svg" />
+      <img height="170" src="https://raw.githubusercontent.com/syafiqgit/syafiqgit/output/stats.svg" alt="Syafiq's GitHub stats" />
+    </picture>
+  </a>
+  <a href="https://github.com/syafiqgit?tab=repositories">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syafiqgit/syafiqgit/output/top-langs-dark.svg" />
+      <img height="170" src="https://raw.githubusercontent.com/syafiqgit/syafiqgit/output/top-langs.svg" alt="Most used languages" />
+    </picture>
+  </a>
+</div>
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syafiqgit/syafiqgit/output/snake-dark.svg" />
+  <img width="100%" src="https://raw.githubusercontent.com/syafiqgit/syafiqgit/output/snake.svg" alt="Snake eating my contribution graph" />
+</picture>
 
 ---
 
 <div align="center">
 
 Got a project in mind? [Let's talk](mailto:syafiqsteam744@gmail.com).
+
+<img src="https://komarev.com/ghpvc/?username=syafiqgit&label=Profile%20views&color=2F81F7&style=flat" alt="Profile views" />
 
 </div>
